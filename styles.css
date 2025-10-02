@@ -1,0 +1,38 @@
+body{
+  background-color: #ECFDF5;
+}
+.para{
+  color: #6B7280;
+  font-family: Karla;
+  font-style: extra-bold;
+  margin-bottom: 0;
+}
+.subtitle{
+  color: #10B981;
+  margin-top: 0;
+  
+}
+.title{
+  color: #111827
+}
+#generate{
+  background-color: #10B981;
+  color: white;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-family: Karla;
+  font-style: extra-bold;
+  border: none;
+  margin-top: 30px;
+}
+
+input {
+  background-color: #1F2937;
+  color: #10B981;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  width: 200px;
+  margin: 5px;
+  font-size: 16px;
+}
